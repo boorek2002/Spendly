@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "spendly",
-    "slug": "snack-6ef6c84a-7e0a-4a5f-8e09-b8866b7327ad",
+    "slug": "snack-c9777c2b-b940-4f5c-a1df-3d4c84de033d",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,7 +20,8 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
     },
     "web": {
       "favicon": "./assets/favicon.png"
